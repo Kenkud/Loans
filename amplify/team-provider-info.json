@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-loans-dev-3d785-authRole",
+      "UnauthRoleArn": "arn:aws:iam::180294206991:role/amplify-loans-dev-3d785-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::180294206991:role/amplify-loans-dev-3d785-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-loans-dev-3d785-deployment",
+      "UnauthRoleName": "amplify-loans-dev-3d785-unauthRole",
+      "StackName": "amplify-loans-dev-3d785",
+      "StackId": "arn:aws:cloudformation:us-east-1:180294206991:stack/amplify-loans-dev-3d785/7aaf7370-eefd-11ef-a656-0ea02620cf09",
+      "AmplifyAppId": "d1lwhp0r1z3zxv"
+    },
+    "categories": {
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d1lwhp0r1z3zxv",
+          "type": "manual"
+        }
+      }
+    }
+  }
+}
